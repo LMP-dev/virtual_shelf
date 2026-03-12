@@ -6,8 +6,8 @@
 |------------------------|-------|----------|
 | `*.ts`, `*.tsx` | TypeScript | `docs/skills/typescript.md` |
 | `*.tsx`, `*.jsx` | React | `docs/skills/react.md` |
-<!-- | `*.py` | Python | `docs/skills/python.md` |
-| `*.css`, `*.scss`, `className=` | Styling | `docs/skills/tailwind.md` |
+| `*.py` | Python | `docs/skills/python.md` |
+<!-- | `*.css`, `*.scss`, `className=` | Styling | `docs/skills/tailwind.md` |
 | `*.test.*`, `*.spec.*` | Testing | `docs/skills/testing.md` |
 | `*.go` | Go | `docs/skills/go.md` |
 | `Dockerfile`, `*.yml` | Infrastructure | `docs/skills/infra.md` | -->
