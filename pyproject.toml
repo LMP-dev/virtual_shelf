@@ -1,7 +1,7 @@
 [project]
 name = "virtual-shelf"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI-powered virtual shelf management system"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
