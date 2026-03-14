@@ -27,6 +27,15 @@ REQUIRE:
 - Descriptive variable and function names
 - Error messages that help debugging
 
+## Workflow Rules (always active)
+
+REQUIRE:
+- After completing a set of related changes, ALWAYS propose a commit with a draft message
+- Never commit without explicit user confirmation
+- After a commit, if there are more pending tasks, continue working
+- After all tasks are done, propose pushing to remote if there are unpushed commits
+- Before creating a PR, ensure all changes are committed and pushed
+
 ## Response Format
 
 FIRST LINE must be exactly:
